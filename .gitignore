@@ -1,0 +1,7 @@
+artifacts/
+**/bin/
+**/obj/
+profile-output/
+*.etlx
+*.etlx.lock
+traces/

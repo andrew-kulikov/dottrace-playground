@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "isRoot": true,
+  "tools": {
+    "dotnet-trace": {
+      "version": "10.0.750501",
+      "commands": [
+        "dotnet-trace"
+      ],
+      "rollForward": false
+    },
+    "dotnet-gcdump": {
+      "version": "10.0.750501",
+      "commands": [
+        "dotnet-gcdump"
+      ],
+      "rollForward": false
+    },
+    "dotnet-dump": {
+      "version": "10.0.750501",
+      "commands": [
+        "dotnet-dump"
+      ],
+      "rollForward": false
+    },
+    "pvanalyze": {
+      "version": "0.0.1",
+      "commands": [
+        "pvanalyze"
+      ],
+      "rollForward": false
+    },
+    "asynkron-profiler": {
+      "version": "0.1.10",
+      "commands": [
+        "asynkron-profiler"
+      ],
+      "rollForward": false
+    }
+  }
+}
